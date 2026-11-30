@@ -1,0 +1,170 @@
+/* Whole page */ 
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5eee5;
+    color: #3b2418;
+}
+
+/* Header */ 
+header {
+    background-color: #4a2418;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header img {
+    width: 120px;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header a:hover {
+    color: orange;
+}
+
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h1 {
+    color: #4a2418;
+    font-size: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #4a2418;
+    font-size: 30px;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/*           */
+main > section:first-child {
+    background-color: #e8d3bc;
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 15px;
+}
+
+main > section:first-child h1 {
+    font-size: 45px;
+}
+
+main > section:first-child h4 {
+    font-size: 20px;
+    font-weight: normal;
+}
+
+/* Button */ 
+button {
+    background-color: #4a2418;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8b4a32;
+}
+
+/* Box-card */ 
+.box-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-height: 180px;
+    background-color: white;
+    padding: 20px;
+    margin: 1%;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.box-card h3 {
+    color: #6b3825;
+    font-size: 22px;
+}
+
+.box-card p {
+    color: #555;
+}
+
+/* About */ 
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+main li {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Contact */ 
+main a {
+    color: #8b4a32;
+    text-decoration: none;
+}
+
+main a:hover {
+    text-decoration: underline;
+}
+
+iframe {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Footer */
+footer {
+    background-color: #4a2418;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px;
+}
+
